@@ -3,6 +3,8 @@ First: create **a new conda environment**.
 conda create --name langchain01 python=3.9.18
 conda activate langchain01
 ```
+
+After having activated it, execute the following commands:
 ```
 pip install jupyterlab
 pip install langchain -U
