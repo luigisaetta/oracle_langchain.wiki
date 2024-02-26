@@ -8,6 +8,7 @@ After having activated it, execute the following commands:
 ```
 pip install jupyterlab
 pip install langchain -U
+pip install langchainhub
 pip install pandas
 pip install numpy
 pip install tqdm
