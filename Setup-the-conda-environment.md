@@ -1,3 +1,4 @@
+First: create **a new conda environment**.
 ```
 conda create --name langchain01 python=3.9.18
 conda activate langchain01
