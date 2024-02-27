@@ -10,7 +10,7 @@ This is a template:
 DB_USER = "vector"
 DB_PWD = "xxxxx"
 DB_HOST_IP = "xxx.yyy.46.152"
-DB_SERVICE = "freepdb1"
+DB_SERVICE = "your-service-name"
 
 COMPARTMENT_OCID = "ocid1.compartment.oc1..xxxxxxxxxx"
 ```
